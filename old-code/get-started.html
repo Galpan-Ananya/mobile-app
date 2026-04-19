@@ -1,0 +1,401 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Get Started – Bloom</title>
+    <meta name="description" content="Start your free 3-month Bloom subscription. Download on the App Store or Google Play and begin your mindfulness journey today.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Plus Jakarta Sans', sans-serif; }
+
+        :root {
+            --bg: #fcf8f6;
+            --text: #2b0c0c;
+            --muted: #6a5050;
+            --btn-dark: #2b0c0c;
+            --pink-light: #ffe0e0;
+        }
+
+        body {
+            background: var(--bg);
+            color: var(--text);
+            min-height: 100vh;
+            overflow-x: hidden;
+        }
+
+        /* ── Header ─────────────────────── */
+        header {
+            position: fixed;
+            top: 0; left: 0; right: 0;
+            z-index: 100;
+            padding: 28px 48px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+
+        .logo {
+            background: #000;
+            color: #fff;
+            padding: 10px 22px;
+            border-radius: 50px;
+            font-weight: 800;
+            font-size: 1.15rem;
+            text-decoration: none;
+            letter-spacing: -1px;
+        }
+
+        nav {
+            display: flex;
+            background: rgba(255,255,255,0.45);
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+            border: 1px solid rgba(255,255,255,0.6);
+            padding: 6px;
+            border-radius: 50px;
+            gap: 4px;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: var(--text);
+            padding: 8px 18px;
+            border-radius: 30px;
+            font-size: 0.88rem;
+            font-weight: 500;
+            transition: background 0.25s ease;
+        }
+
+        nav a:hover { background: rgba(255,255,255,0.85); }
+
+        .btn-try {
+            background: var(--pink-light);
+            color: var(--text);
+            padding: 12px 24px;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 0.9rem;
+            transition: transform 0.2s ease;
+        }
+
+        .btn-try:hover { transform: scale(1.03); }
+
+        /* ── Hero Text ──────────────────── */
+        .hero {
+            padding-top: 160px;
+            text-align: center;
+            padding-bottom: 60px;
+            position: relative;
+            z-index: 2;
+        }
+
+        .hero h1 {
+            font-family: 'Instrument Serif', serif;
+            font-size: 4.2rem;
+            font-weight: 400;
+            letter-spacing: -1.5px;
+            color: var(--text);
+            margin-bottom: 18px;
+            animation: fadeUp 0.7s ease both;
+        }
+
+        .hero p {
+            font-size: 1.05rem;
+            color: var(--muted);
+            margin-bottom: 40px;
+            animation: fadeUp 0.7s 0.1s ease both;
+        }
+
+        /* ── Download Buttons ───────────── */
+        .download-row {
+            display: flex;
+            justify-content: center;
+            gap: 16px;
+            margin-bottom: 70px;
+            flex-wrap: wrap;
+            animation: fadeUp 0.7s 0.2s ease both;
+        }
+
+        .btn-store {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            background: var(--btn-dark);
+            color: #fff;
+            text-decoration: none;
+            padding: 14px 28px;
+            border-radius: 50px;
+            font-size: 0.95rem;
+            font-weight: 600;
+            transition: transform 0.25s ease, box-shadow 0.25s ease;
+            box-shadow: 0 4px 20px rgba(43,12,12,0.18);
+        }
+
+        .btn-store:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 10px 32px rgba(43,12,12,0.25);
+        }
+
+        .btn-store svg { flex-shrink: 0; }
+
+        .btn-store-inner { display: flex; flex-direction: column; text-align: left; }
+
+        .btn-store-sub {
+            font-size: 0.68rem;
+            font-weight: 500;
+            opacity: 0.7;
+            letter-spacing: 0.3px;
+        }
+
+        .btn-store-name {
+            font-size: 1rem;
+            font-weight: 700;
+            line-height: 1.1;
+        }
+
+        /* ── Fanned Cards ───────────────── */
+        .cards-scene {
+            position: relative;
+            width: 100%;
+            max-width: 900px;
+            margin: 0 auto;
+            height: 560px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            animation: fadeUp 0.8s 0.3s ease both;
+        }
+
+        .photo-card {
+            position: absolute;
+            width: 300px;
+            height: 420px;
+            border-radius: 28px;
+            overflow: hidden;
+            box-shadow: 0 30px 80px rgba(0,0,0,0.12);
+            transition: transform 0.5s cubic-bezier(0.2,0.8,0.2,1);
+        }
+
+        .photo-card img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+        }
+
+        .card-left {
+            transform: translateX(-210px) rotate(-10deg) translateY(20px);
+            z-index: 1;
+            filter: brightness(0.92);
+        }
+
+        .card-center {
+            transform: translateX(0) rotate(0deg) translateY(-20px);
+            z-index: 3;
+            box-shadow: 0 40px 100px rgba(0,0,0,0.18);
+        }
+
+        .card-right {
+            transform: translateX(210px) rotate(10deg) translateY(20px);
+            z-index: 1;
+            filter: brightness(0.92);
+        }
+
+        /* Hover fan-out */
+        .cards-scene:hover .card-left  { transform: translateX(-270px) rotate(-14deg) translateY(30px); }
+        .cards-scene:hover .card-center { transform: translateX(0) rotate(0) translateY(-40px) scale(1.04); }
+        .cards-scene:hover .card-right  { transform: translateX(270px) rotate(14deg) translateY(30px); }
+
+        /* Floating animation */
+        @keyframes float {
+            0%, 100% { margin-top: 0; }
+            50% { margin-top: -14px; }
+        }
+
+        .card-center { animation: float 5s ease-in-out infinite; }
+        .card-left   { animation: float 6s ease-in-out 0.8s infinite; }
+        .card-right  { animation: float 7s ease-in-out 1.6s infinite; }
+
+        /* ── Bottom Strip ───────────────── */
+        .strip {
+            background: var(--btn-dark);
+            padding: 22px 48px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 60px;
+            flex-wrap: wrap;
+        }
+
+        .strip-stat {
+            text-align: center;
+            color: #fff;
+        }
+
+        .strip-stat strong {
+            display: block;
+            font-family: 'Instrument Serif', serif;
+            font-size: 2rem;
+            font-weight: 400;
+            line-height: 1;
+            margin-bottom: 4px;
+        }
+
+        .strip-stat span {
+            font-size: 0.8rem;
+            font-weight: 500;
+            opacity: 0.6;
+            letter-spacing: 0.5px;
+        }
+
+        .strip-divider {
+            width: 1px;
+            height: 40px;
+            background: rgba(255,255,255,0.12);
+        }
+
+        /* ── Floating Badge ─────────────── */
+        .floating-cta {
+            position: fixed;
+            bottom: 80px;
+            right: 40px;
+            background: #ffc9c9;
+            color: var(--text);
+            padding: 18px 28px;
+            border-radius: 12px;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 1rem;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+            z-index: 1000;
+        }
+
+        .framer-badge {
+            position: fixed;
+            bottom: 30px;
+            right: 40px;
+            display: flex;
+            align-items: center;
+            background: #fff;
+            padding: 10px 16px;
+            border-radius: 8px;
+            font-weight: 600;
+            font-size: 0.85rem;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+            gap: 8px;
+            z-index: 999;
+        }
+
+        /* ── Animations ─────────────────── */
+        @keyframes fadeUp {
+            from { opacity: 0; transform: translateY(28px); }
+            to   { opacity: 1; transform: translateY(0); }
+        }
+
+        /* ── Responsive ─────────────────── */
+        @media (max-width: 768px) {
+            header { padding: 20px 24px; }
+            nav { display: none; }
+            .hero h1 { font-size: 2.8rem; }
+            .cards-scene { height: 400px; }
+            .photo-card { width: 200px; height: 300px; }
+            .card-left  { transform: translateX(-130px) rotate(-10deg) translateY(15px); }
+            .card-right { transform: translateX(130px) rotate(10deg) translateY(15px); }
+            .strip { gap: 30px; padding: 22px 24px; }
+            .strip-divider { display: none; }
+            .floating-cta { display: none; }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <a href="index.html" class="logo">bloom</a>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="faq.html">FAQ</a>
+            <a href="#">Pricing</a>
+            <a href="#">Blog</a>
+        </nav>
+        <a href="#" class="btn-try">Try for free</a>
+    </header>
+
+    <!-- Hero -->
+    <section class="hero">
+        <h1>Get started for free</h1>
+        <p>Start your free 3-month subscription from the links below.</p>
+
+        <div class="download-row">
+            <!-- App Store -->
+            <a href="#" class="btn-store" id="btn-appstore">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="white"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.8-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z"/></svg>
+                <div class="btn-store-inner">
+                    <span class="btn-store-sub">Download on the</span>
+                    <span class="btn-store-name">App Store</span>
+                </div>
+            </a>
+
+            <!-- Google Play -->
+            <a href="#" class="btn-store" id="btn-googleplay">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="white"><path d="M3.18 23.76c.3.17.64.24.99.19l12.12-12.1L12.97 8.5 3.18 23.76zm17.11-10.33L17.64 12l-3.11-3.1 3.11-3.11 2.65 1.43c.76.43.76 1.58 0 2.01zM3.18.24L12.97 15.5l3.32-3.32L4.17.05C3.82 0 3.48.07 3.18.24zm0 0"/></svg>
+                <div class="btn-store-inner">
+                    <span class="btn-store-sub">Get it on</span>
+                    <span class="btn-store-name">Google Play</span>
+                </div>
+            </a>
+        </div>
+
+        <!-- Fanned Photo Cards -->
+        <div class="cards-scene" id="cards">
+            <div class="photo-card card-left">
+                <img src="assets/girl_left.png" alt="Happy woman meditating">
+            </div>
+            <div class="photo-card card-center">
+                <img src="assets/girl_center.png" alt="Calm woman in pink hoodie">
+            </div>
+            <div class="photo-card card-right">
+                <img src="assets/girl_right.png" alt="Smiling woman in white">
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats Strip -->
+    <div class="strip">
+        <div class="strip-stat">
+            <strong>100K+</strong>
+            <span>ACTIVE USERS</span>
+        </div>
+        <div class="strip-divider"></div>
+        <div class="strip-stat">
+            <strong>4.9 ★</strong>
+            <span>APP STORE RATING</span>
+        </div>
+        <div class="strip-divider"></div>
+        <div class="strip-stat">
+            <strong>500+</strong>
+            <span>GUIDED SESSIONS</span>
+        </div>
+        <div class="strip-divider"></div>
+        <div class="strip-stat">
+            <strong>Free</strong>
+            <span>3-MONTH TRIAL</span>
+        </div>
+    </div>
+
+    <a href="#" class="floating-cta">Get this template for FREE</a>
+
+    <div class="framer-badge">
+        <svg width="12" height="18" viewBox="0 0 12 18" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M0 0H12V6H6L0 0Z" fill="black"/>
+            <path d="M0 6H6L12 12H0V6Z" fill="black"/>
+            <path d="M0 12H6V18L0 12Z" fill="black"/>
+        </svg>
+        Made in Framer
+    </div>
+
+</body>
+</html>

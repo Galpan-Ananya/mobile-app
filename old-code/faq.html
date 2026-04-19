@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FAQ – Bloom</title>
+    <meta name="description" content="Find answers to the most common questions about Bloom — the mindful meditation app trusted by 100,000+ users.">
+    <link rel="stylesheet" href="faq.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- Header -->
+    <header>
+        <a href="index.html" class="logo">bloom</a>
+
+        <nav>
+            <a href="index.html#hero">Features</a>
+            <a href="index.html#faq">FAQ</a>
+            <a href="#">Pricing</a>
+            <a href="#">Blog</a>
+        </nav>
+
+        <a href="#" class="btn-try">Try for free</a>
+    </header>
+
+    <!-- Hero -->
+    <section class="faq-hero">
+        <div class="faq-hero-inner">
+            <span class="eyebrow">HELP CENTER</span>
+            <h1>How can we<br><em>help you?</em></h1>
+            <p>Browse our most frequently asked questions below, or search for a specific topic.</p>
+
+            <div class="search-bar">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg>
+                <input type="text" id="faq-search" placeholder="Search questions…" autocomplete="off">
+            </div>
+        </div>
+    </section>
+
+    <!-- Category Tabs -->
+    <section class="faq-tabs-section">
+        <div class="faq-tabs" id="faq-tabs">
+            <button class="tab active" data-cat="all">All</button>
+            <button class="tab" data-cat="general">General</button>
+            <button class="tab" data-cat="account">Account</button>
+            <button class="tab" data-cat="premium">Premium</button>
+            <button class="tab" data-cat="privacy">Privacy</button>
+            <button class="tab" data-cat="technical">Technical</button>
+        </div>
+    </section>
+
+    <!-- FAQ Grid -->
+    <main class="faq-main">
+        <div class="faq-grid" id="faq-grid">
+
+            <!-- General -->
+            <div class="faq-group" data-cat="general">
+                <h2 class="group-title">General</h2>
+
+                <div class="faq-item">
+                    <button class="faq-q" onclick="toggle(this)">
+                        <span>What is Bloom?</span>
+                        <div class="faq-icon"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg></div>
+                    </button>
+                    <div class="faq-a">
+                        <p>Bloom is a mindful meditation app designed to help you find calm, focus, and inner peace. With guided sessions ranging from 3 to 30 minutes, it adapts to your schedule and mental state so you can practice mindfulness anytime, anywhere.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button class="faq-q" onclick="toggle(this)">
+                        <span>Is Bloom free to use?</span>
+                        <div class="faq-icon"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg></div>
+                    </button>
+                    <div class="faq-a">
+                        <p>Yes! Bloom offers a free plan with access to essential meditations, basic programs, and progress tracking. For full access — including all programs, personalized plans, advanced analytics, and offline listening — you can upgrade to Bloom Premium.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button class="faq-q" onclick="toggle(this)">
+                        <span>Do I need meditation experience to use Bloom?</span>
+                        <div class="faq-icon"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg></div>
+                    </button>
+                    <div class="faq-a">
+                        <p>Not at all! Bloom is designed for everyone — from complete beginners to seasoned meditators. Our guided sessions walk you through every exercise step by step, and our onboarding quiz personalizes the experience to your level.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button class="faq-q" onclick="toggle(this)">
+                        <span>How long should I meditate each day?</span>
+                        <div class="faq-icon"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg></div>
+                    </button>
+                    <div class="faq-a">
+                        <p>Even just 5 minutes a day can make a meaningful difference. Bloom offers sessions ranging from 3 to 30 minutes so you can fit mindfulness into any schedule — morning, lunch break, or bedtime.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Account -->
+            <div class="faq-group" data-cat="account">
+                <h2 class="group-title">Account</h2>
+
+                <div class="faq-item">
+                    <button class="faq-q" onclick="toggle(this)">
+                        <span>Can I use Bloom on multiple devices?</span>
+                        <div class="faq-icon"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg></div>
+                    </button>
+                    <div class="faq-a">
+                        <p>Yes! Your Bloom account syncs seamlessly across all your devices — iPhone, Android, iPad, and web. Your progress, streaks, and favorites follow you everywhere.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button class="faq-q" onclick="toggle(this)">
+                        <span>How do I reset my password?</span>
+                        <div class="faq-icon"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg></div>
+                    </button>
+                    <div class="faq-a">
+                        <p>Go to the login screen, tap "Forgot password", and enter your email address. You'll receive a reset link within a few minutes. Check your spam folder if it doesn't arrive.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button class="faq-q" onclick="toggle(this)">
+                        <span>How do I delete my account?</span>
+                        <div class="faq-icon"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg></div>
+                    </button>
+                    <div class="faq-a">
+                        <p>You can delete your account from Settings → Account → Delete Account. Please note that this action is irreversible and all your data, including streaks and progress, will be permanently removed.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Premium -->
+            <div class="faq-group" data-cat="premium">
+                <h2 class="group-title">Premium</h2>
+
+                <div class="faq-item">
+                    <button class="faq-q" onclick="toggle(this)">
+                        <span>What's included in Bloom Premium?</span>
+                        <div class="faq-icon"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg></div>
+                    </button>
+                    <div class="faq-a">
+                        <p>Premium includes: unlimited access to all guided sessions and programs, offline listening, personalized daily plans, advanced mood tracking, sleep soundscapes, and priority customer support.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button class="faq-q" onclick="toggle(this)">
+                        <span>How do I cancel my subscription?</span>
+                        <div class="faq-icon"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg></div>
+                    </button>
+                    <div class="faq-a">
+                        <p>You can cancel anytime from your account settings — no hidden fees, no complicated steps. Your Premium access continues until the end of the current billing period.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button class="faq-q" onclick="toggle(this)">
+                        <span>Is there a free trial for Premium?</span>
+                        <div class="faq-icon"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg></div>
+                    </button>
+                    <div class="faq-a">
+                        <p>Yes — new users get a 7-day free trial of Bloom Premium. No credit card required. After the trial, you can choose to subscribe or continue on the free plan.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Privacy -->
+            <div class="faq-group" data-cat="privacy">
+                <h2 class="group-title">Privacy</h2>
+
+                <div class="faq-item">
+                    <button class="faq-q" onclick="toggle(this)">
+                        <span>Is my data safe with Bloom?</span>
+                        <div class="faq-icon"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg></div>
+                    </button>
+                    <div class="faq-a">
+                        <p>Absolutely. We use industry-standard encryption for all data in transit and at rest. We never sell your personal data to third parties. You can read our full Privacy Policy for complete details.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button class="faq-q" onclick="toggle(this)">
+                        <span>Does Bloom share data with third parties?</span>
+                        <div class="faq-icon"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg></div>
+                    </button>
+                    <div class="faq-a">
+                        <p>We do not sell, rent, or trade your personal data. We may use anonymized, aggregated analytics to improve our service, but your individual data stays private and secure.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Technical -->
+            <div class="faq-group" data-cat="technical">
+                <h2 class="group-title">Technical</h2>
+
+                <div class="faq-item">
+                    <button class="faq-q" onclick="toggle(this)">
+                        <span>Which devices and platforms does Bloom support?</span>
+                        <div class="faq-icon"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg></div>
+                    </button>
+                    <div class="faq-a">
+                        <p>Bloom is available on iOS (iPhone & iPad), Android, and modern web browsers. We recommend keeping the app updated to the latest version for the best experience.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button class="faq-q" onclick="toggle(this)">
+                        <span>Can I use Bloom offline?</span>
+                        <div class="faq-icon"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg></div>
+                    </button>
+                    <div class="faq-a">
+                        <p>Yes, with a Premium subscription you can download sessions for offline use. Simply tap the download icon next to any session when connected to Wi-Fi, and it'll be available even without internet.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button class="faq-q" onclick="toggle(this)">
+                        <span>The app isn't loading — what should I do?</span>
+                        <div class="faq-icon"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg></div>
+                    </button>
+                    <div class="faq-a">
+                        <p>Try these steps: 1) Force-close and reopen the app. 2) Check your internet connection. 3) Update the app to the latest version. 4) Restart your device. If the issue persists, contact our support team.</p>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+        <!-- No results -->
+        <div class="no-results" id="no-results" style="display:none;">
+            <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg>
+            <h3>No results found</h3>
+            <p>Try a different search term or browse by category above.</p>
+        </div>
+    </main>
+
+    <!-- CTA Banner -->
+    <section class="faq-cta">
+        <div class="faq-cta-inner">
+            <span class="eyebrow" style="color: rgba(255,255,255,0.6);">STILL NEED HELP?</span>
+            <h2>We're here for you,<br><em>always</em></h2>
+            <p>Our support team is available 24/7 to answer any questions you have.</p>
+            <div class="cta-buttons">
+                <a href="#" class="btn-cta-primary">Contact support</a>
+                <a href="#" class="btn-cta-ghost">Join community</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-inner">
+            <a href="index.html" class="footer-logo">bloom</a>
+            <p>© 2025 Bloom. All rights reserved.</p>
+            <div class="footer-links">
+                <a href="#">Privacy</a>
+                <a href="#">Terms</a>
+                <a href="#">Contact</a>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Accordion
+        function toggle(btn) {
+            const item = btn.closest('.faq-item');
+            const isOpen = item.classList.contains('open');
+            document.querySelectorAll('.faq-item').forEach(i => i.classList.remove('open'));
+            if (!isOpen) item.classList.add('open');
+        }
+
+        // Category tabs
+        const tabs = document.querySelectorAll('.tab');
+        tabs.forEach(tab => {
+            tab.addEventListener('click', () => {
+                tabs.forEach(t => t.classList.remove('active'));
+                tab.classList.add('active');
+                const cat = tab.dataset.cat;
+                filterItems(cat, document.getElementById('faq-search').value);
+            });
+        });
+
+        // Search
+        document.getElementById('faq-search').addEventListener('input', function () {
+            const activeCat = document.querySelector('.tab.active').dataset.cat;
+            filterItems(activeCat, this.value);
+        });
+
+        function filterItems(cat, query) {
+            const q = query.trim().toLowerCase();
+            let anyVisible = false;
+
+            document.querySelectorAll('.faq-group').forEach(group => {
+                const groupCat = group.dataset.cat;
+                const inCat = cat === 'all' || cat === groupCat;
+                let groupVisible = false;
+
+                group.querySelectorAll('.faq-item').forEach(item => {
+                    const text = item.textContent.toLowerCase();
+                    const matchesSearch = q === '' || text.includes(q);
+                    const visible = inCat && matchesSearch;
+                    item.style.display = visible ? '' : 'none';
+                    if (visible) { groupVisible = true; anyVisible = true; }
+                });
+
+                group.style.display = groupVisible ? '' : 'none';
+            });
+
+            document.getElementById('no-results').style.display = anyVisible ? 'none' : 'block';
+        }
+
+        // Scroll reveal
+        const observer = new IntersectionObserver(entries => {
+            entries.forEach(e => {
+                if (e.isIntersecting) {
+                    e.target.style.opacity = '1';
+                    e.target.style.transform = 'translateY(0)';
+                    observer.unobserve(e.target);
+                }
+            });
+        }, { threshold: 0.08 });
+
+        document.querySelectorAll('.faq-group, .faq-cta-inner').forEach(el => {
+            el.style.opacity = '0';
+            el.style.transform = 'translateY(28px)';
+            el.style.transition = 'opacity 0.65s ease, transform 0.65s ease';
+            observer.observe(el);
+        });
+    </script>
+
+</body>
+</html>
